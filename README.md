@@ -78,6 +78,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 04  | Leetcode-13       | [java](./0055-Roman_to_Integer/Solution.java)                    |
 | 05  | Leetcode-8        | [java](./0056-String_to_er_(atoi)/Solution.java)                 |
 | 06  | Leetcode-5        | [java](./0057-Longest_Palindromic_Substring/Solution.java)       |
+| 07  | Leetcode-1781     | [java](./0058-Sum_of_Beauty_of_All_Substrings/Solution.java)     |
 
 
 

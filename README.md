@@ -79,7 +79,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 05  | Leetcode-8        | [java](./0056-String_to_er_(atoi)/Solution.java)                 |
 | 06  | Leetcode-5        | [java](./0057-Longest_Palindromic_Substring/Solution.java)       |
 | 07  | Leetcode-1781     | [java](./0058-Sum_of_Beauty_of_All_Substrings/Solution.java)     |
-| 08  | Leetcode-334      | [java](./0059-Reverse_String/Solution.java)                      |
+| 08  | Leetcode-344      | [java](./0059-Reverse_String/Solution.java)                      |
 | 09  | Leetcode-125      | [java](./0060-Valid_Palindrome/Solution.java)                    |
 | 10  | Leetcode-1903     | [java](./0061-Largest_Odd_Number_in_String/Solution.java)        |
 | 11  | Leetcode-14       | [java](./0062-Longest_Common_Prefix/Solution.java)               |

@@ -71,22 +71,22 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 16 | Leetcode-1539            | [java](./0049-Kth_Missing_Positive_Number/Solution.java)              |
 
 # Strings
-| #   | Problem           | Solution                                                         |
-| --- | ----------------- | -----------------------------------------------------------------|
-| 01  | Leetcode-28       | [java](./0028-First_Occurrence_in_a_String/Solution.java)        |  
-| 02  | Leetcode-1021     | [java](./0053-Remove_Outermost_Parentheses/Solution.java)        |
-| 03  | Leetcode-1614     | [java](./0054-Maximum_Nesting_Depth_Parentheses/Solution.java)   |
-| 04  | Leetcode-13       | [java](./0055-Roman_to_Integer/Solution.java)                    |
-| 05  | Leetcode-8        | [java](./0056-String_to_er_(atoi)/Solution.java)                 |
-| 06  | Leetcode-5        | [java](./0057-Longest_Palindromic_Substring/Solution.java)       |
-| 07  | Leetcode-1781     | [java](./0058-Sum_of_Beauty_of_All_Substrings/Solution.java)     |
-| 08  | Leetcode-344      | [java](./0059-Reverse_String/Solution.java)                      |
-| 09  | Leetcode-125      | [java](./0060-Valid_Palindrome/Solution.java)                    |
-| 10  | Leetcode-1903     | [java](./0061-Largest_Odd_Number_in_String/Solution.java)        |
-| 11  | Leetcode-14       | [java](./0062-Longest_Common_Prefix/Solution.java)               |
-| 12  | Leetcode-796      | [java](./0063-Rotate_String/Solution.java)                       |
-| 13  | Leetcode-242      | [java](./0064-Valid_Anagram/Solution.java)                       |
-| 14  | LeetCode-451      | [java](./0065-Sort_Characters_By_Frequency/Solution.java)        |
+| #   | Problem           | Solution                                                          |
+| --- | ----------------- | ----------------------------------------------------------------- |
+| 01  | Leetcode-28       | [java](./0028-First_Occurrence_in_a_String/Solution.java)         |  
+| 02  | Leetcode-1021     | [java](./0053-Remove_Outermost_Parentheses/Solution.java)         |
+| 03  | Leetcode-1614     | [java](./0054-Maximum_Nesting_Depth_Parentheses/Solution.java)    |
+| 04  | Leetcode-13       | [java](./0055-Roman_to_Integer/Solution.java)                     |
+| 05  | Leetcode-8        | [java](./0056-String_to_er_(atoi)/Solution.java)                  |
+| 06  | Leetcode-5        | [java](./0057-Longest_Palindromic_Substring/Solution.java)        |
+| 07  | Leetcode-1781     | [java](./0058-Sum_of_Beauty_of_All_Substrings/Solution.java)      |
+| 08  | Leetcode-344      | [java](./0059-Reverse_String/Solution.java)                       |
+| 09  | Leetcode-125      | [java](./0060-Valid_Palindrome/Solution.java)                     |
+| 10  | Leetcode-1903     | [java](./0061-Largest_Odd_Number_in_String/Solution.java)         |
+| 11  | Leetcode-14       | [java](./0062-Longest_Common_Prefix/Solution.java)                |
+| 12  | Leetcode-796      | [java](./0063-Rotate_String/Solution.java)                        |
+| 13  | Leetcode-242      | [java](./0064-Valid_Anagram/Solution.java)                        |
+| 14  | LeetCode-451      | [java](./0065-Sort_Characters_By_Frequency/Solution.java)         |
 
 
 # Misclenous

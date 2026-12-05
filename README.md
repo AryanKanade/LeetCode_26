@@ -18,13 +18,13 @@ I made this repository to track my progress on LeetCode and I will be posting al
 
 # Recursion
 
-| #   | Problem           | Solution                                                |
-| --- | ----------------- | ------------------------------------------------------- |
-| 1   | Remove_Duplicates | [Java](./0011-Remove_Duplicate_Recursion/Solution.java) |
-| 2   | Print_Subsequence | [java](./0012-Print_Subsequences/Solution.java)         |
-| 3   | Leetcode-125      | [java](./0013-isPalindrome_recursion/Solution.java)     |
-| 4   | Leetcode-344      | [java](./0067-Reverse_String/Solution.java)             |
-
+|  #  | Problem           | Solution                                                       |
+| --- | ----------------- | -------------------------------------------------------------- |
+|  1  | Remove_Duplicates | [Java](./0011-Remove_Duplicate_Recursion/Solution.java)        |
+|  2  | Print_Subsequence | [java](./0012-Print_Subsequences/Solution.java)                |
+|  3  | Leetcode-125      | [java](./0013-isPalindrome_recursion/Solution.java)            |
+|  4  | Leetcode-344      | [java](./0067-Reverse_String/Solution.java)                    |
+|  5  | Leetcode-1752     | [java](./0068-Check_Array_Is_Sorted_and_Rotated/Solution.java) |
 
 # Arrays
 

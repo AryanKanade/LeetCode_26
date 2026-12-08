@@ -27,6 +27,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 |  5  | Leetcode-1752     | [java](./0068-Check_Array_Is_Sorted_and_Rotated/Solution.java) |
 |  6  | Leetcode-509      | [java](./0069-Fibonacci_Number/Solution.java)                  |
 |  7  | Leetcode-50       | [java](./0070-Pow(x,%20n)/Solution.java)                       |
+|  8  | Leetcode-22       | [java](./0071-Generate_Parentheses/Solution.java)              |
 
 # Arrays
 

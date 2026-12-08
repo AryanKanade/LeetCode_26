@@ -28,6 +28,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 |  6  | Leetcode-509      | [java](./0069-Fibonacci_Number/Solution.java)                  |
 |  7  | Leetcode-50       | [java](./0070-Pow(x,%20n)/Solution.java)                       |
 |  8  | Leetcode-22       | [java](./0071-Generate_Parentheses/Solution.java)              |
+|  9  | Leetcide-78       | [java](./0072-Subsets/Solution.java)                           |
 
 # Arrays
 

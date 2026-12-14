@@ -18,18 +18,19 @@ I made this repository to track my progress on LeetCode and I will be posting al
 
 # Recursion
 
-|  #  | Problem           | Solution                                                       |
-| --- | ----------------- | -------------------------------------------------------------- |
-| 1   | Remove_Duplicates | [Java](./0011-Remove_Duplicate_Recursion/Solution.java)        |
-| 2   | Print_Subsequence | [java](./0012-Print_Subsequences/Solution.java)                |
-| 3   | Leetcode-125      | [java](./0013-isPalindrome_recursion/Solution.java)            |
-| 4   | Leetcode-344      | [java](./0067-Reverse_String/Solution.java)                    |
-| 5   | Leetcode-1752     | [java](./0068-Check_Array_Is_Sorted_and_Rotated/Solution.java) |
-| 6   | Leetcode-509      | [java](./0069-Fibonacci_Number/Solution.java)                  |
-| 7   | Leetcode-50       | [java](./0070-Pow(x,%20n)/Solution.java)                       |
-| 8   | Leetcode-22       | [java](./0071-Generate_Parentheses/Solution.java)              |
-| 9   | Leetcode-78       | [java](./0072-Subsets/Solution.java)                           |
-| 10  | Leetcode-1922     | [java](./0073-Count_Good_Numbers/Solution.java)                |
+|  #  | Problem              | Solution                                                       |
+| --- | -------------------- | -------------------------------------------------------------- |
+| 1   | Remove_Duplicates    | [Java](./0011-Remove_Duplicate_Recursion/Solution.java)        |
+| 2   | Print_Subsequence    | [java](./0012-Print_Subsequences/Solution.java)                |
+| 3   | Leetcode-125         | [java](./0013-isPalindrome_recursion/Solution.java)            |
+| 4   | Leetcode-344         | [java](./0067-Reverse_String/Solution.java)                    |
+| 5   | Leetcode-1752        | [java](./0068-Check_Array_Is_Sorted_and_Rotated/Solution.java) |
+| 6   | Leetcode-509         | [java](./0069-Fibonacci_Number/Solution.java)                  |
+| 7   | Leetcode-50          | [java](./0070-Pow(x,%20n)/Solution.java)                       |
+| 8   | Leetcode-22          | [java](./0071-Generate_Parentheses/Solution.java)              |
+| 9   | Leetcode-78          | [java](./0072-Subsets/Solution.java)                           |
+| 10  | Leetcode-1922        | [java](./0073-Count_Good_Numbers/Solution.java)                |
+| 11  | subsequencewithsumk  | [java](./0074-subsequence_with_sum_K/Solution.java)            |
 
 # Arrays
 

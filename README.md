@@ -32,6 +32,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 10  | Leetcode-1922        | [java](./0073-Count_Good_Numbers/Solution.java)                |
 | 11  | subsequencewithsumk  | [java](./0074-subsequence_with_sum_K/Solution.java)            |
 | 12  | Leetcode-90          | [java](./0075-Subsets_II/Solution.java)                        |
+| 13  | Leetcode-39          | [java](./0076-Combination_Sum/Solution.java)                   |
 
 # Arrays
 

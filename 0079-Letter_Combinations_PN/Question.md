@@ -3,7 +3,7 @@ Return the answer in any order.
 
 A mapping of digits to letters (just like on the telephone buttons) is given below. Note that 1 does not map to any letters.
 
-![Phone Keypad](./phone-keypad.webp)
+<img src="./phone-keypad.webp" alt="Phone Keypad" width="300">
  
 
 Example 1:

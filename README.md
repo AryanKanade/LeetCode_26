@@ -35,6 +35,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 13  | Leetcode-39          | [java](./0076-Combination_Sum/Solution.java)                   |
 | 14  | Leetcode-40          | [java](./0077-Combination_Sum_II/Solution.java)                |
 | 15  | Leetcode-216         | [java](./0078-Combination_Sum_III/Solution.java)               |
+| 16  | Leetcode-17          | [java](./0079-Letter_Combinations_PN/Solution.java)            |
 
 # Arrays
 

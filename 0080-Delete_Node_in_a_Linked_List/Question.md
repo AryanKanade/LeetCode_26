@@ -37,6 +37,7 @@ Explanation: You are given the second node with value 5, the linked list should 
 
 
 Example 2:
+
 <img src="./Ex2.webp" alt="Ex2" width="300">
 
 Input: head = [4,5,1,9], node = 1

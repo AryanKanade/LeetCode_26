@@ -101,6 +101,11 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 13  | Leetcode-242      | [java](./0064-Valid_Anagram/Solution.java)                        |
 | 14  | LeetCode-451      | [java](./0065-Sort_Characters_By_Frequency/Solution.java)         |
 
+# Linked-List
+|  #  | Problem            | Solution                                                          |
+| --- | ------------------ | ------------------------------------------------------------------|
+| 01  | Leetcode-237       | [java](./0080-Delete_Node_in_a_Linked_List/Solution.java)         |
+
 
 # Misclenous
 | #  | Problem                  | Solution                                                         |

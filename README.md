@@ -105,6 +105,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 |  #  | Problem            | Solution                                                          |
 | --- | ------------------ | ------------------------------------------------------------------|
 | 01  | Leetcode-237       | [java](./0080-Delete_Node_in_a_Linked_List/Solution.java)         |
+| 02  | Leetcode-206       | [java](./0081-Reverse_Linked_List/Solution.java)                  |
 
 
 # Misclenous

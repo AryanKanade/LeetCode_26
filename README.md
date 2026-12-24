@@ -106,7 +106,8 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | --- | ------------------ | ------------------------------------------------------------------|
 | 01  | Leetcode-237       | [java](./0080-Delete_Node_in_a_Linked_List/Solution.java)         |
 | 02  | Leetcode-206       | [java](./0081-Reverse_Linked_List/Solution.java)                  |
-|  03 | Leetcode-876       | [java](./0082-Middle_of_the_Linked_List/Solution.java)            |
+| 03  | Leetcode-876       | [java](./0082-Middle_of_the_Linked_List/Solution.java)            |
+| 04  | Leetcode-141       | [java](./0083-Linked_List_Cycle/Solution.java)                    |
 
 
 # Misclenous

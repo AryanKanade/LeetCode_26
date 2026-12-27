@@ -110,6 +110,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 04  | Leetcode-141       | [java](./0083-Linked_List_Cycle/Solution.java)                    |
 | 05  | Leetcode-19        | [java](./0084-Remove_Nth_Node_From_End/Solution.java)             |
 | 06  | Leetcode-160       | [java](./0085-Intersection_of_Two_LinkedLists/Solution.java)      |
+| 07  | Leetcode-142       | [java](./0086-Linked_List_Cycle_II/Solution.java)                 |
 
 # Misclenous
 | #  | Problem                  | Solution                                                         |

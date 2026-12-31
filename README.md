@@ -114,6 +114,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 08  | Leetcode-707       | [java](./0087-Design_Linked_List/Solution.java)                   |
 | 09  | Leetcode-328       | [java](./0088-Odd_Even_Linked_List/Solution.java)                 |
 | 10  | Leetcode-234       | [java](./0089-Palindrome_Linked_List/Solution.java)               |
+| 11  | Leetcode-92        | [java](./0090-Reverse_Linked_List_II/Solution.java)               |
 
 # Misclenous
 | #  | Problem                  | Solution                                                         |

@@ -117,6 +117,7 @@ I made this repository to track my progress on LeetCode and I will be posting al
 | 11  | Leetcode-92        | [java](./0090-Reverse_Linked_List_II/Solution.java)               |
 | 12  | Leetcode-2130      | [java](./0091-Maximum_TwinSum_of_LinkedList/Solution.java)        |
 | 13  | Leetcode-24        | [java](./0092-Swap_Nodes_in_Pairs/Solution.java)                  |
+| 14  | Leetcode-61        | [java](./0093-Rotate_List/Solution.java)                          |
 
 # Misclenous
 | #  | Problem                  | Solution                                                         |
